@@ -6,7 +6,7 @@
 </p>
 
 - 🌱 I’m currently learning **Pentesting, and backend security**
-- 👨‍💻 All of my projects are available at 👉 [wannadev's projects](https://ipcscyber.com/) [DOWN]
+- 👨‍💻 All of my projects are available at 👉 [wannadev's projects](https://ipcscyber.com/)
 - 📫 How to reach me: **wc** on [Discord](https://discord.com/users/1041016337146859561)
 
 <h3 align="left">Languages that i know:</h3>
