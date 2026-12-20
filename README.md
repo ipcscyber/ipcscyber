@@ -2,7 +2,7 @@
 <h3 align="center">I'm passionate about cybersecurity and development 🚀</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ipcscyber&label=Profile%20views&color=0e75b6&style=flat" alt="ipcscyber" />
+<a href="https://hits.sh/github.com/ipcscyber/"><img alt="Hits" src="https://hits.sh/github.com/ipcscyber.svg?label=Profile%20views&extraCount=50&color=0e75b6"/></a>
 </p>
 
 - 🌱 I’m currently learning **Pentesting, and backend security**
